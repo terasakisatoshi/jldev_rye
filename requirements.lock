@@ -6,6 +6,8 @@
 #   features: []
 #   all-features: false
 #   with-sources: false
+#   generate-hashes: false
+#   universal: false
 
 -e file:.
 annotated-types==0.6.0
@@ -14,7 +16,7 @@ contourpy==1.2.0
     # via matplotlib
 cycler==0.12.1
     # via matplotlib
-fonttools==4.49.0
+fonttools==4.69.1
     # via matplotlib
 juliacall==0.9.15
     # via jlrye
@@ -33,7 +35,7 @@ packaging==23.2
     # via matplotlib
 pandas==2.2.1
     # via jlrye
-pillow==10.2.0
+pillow==13.0.0
     # via matplotlib
 pydantic==2.6.3
     # via jlrye

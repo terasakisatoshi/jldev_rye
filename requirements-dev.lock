@@ -6,13 +6,15 @@
 #   features: []
 #   all-features: false
 #   with-sources: false
+#   generate-hashes: false
+#   universal: false
 
 -e file:.
 annotated-types==0.6.0
     # via pydantic
 asttokens==2.4.1
     # via stack-data
-black==24.2.0
+black==26.12.0
 click==8.1.7
     # via black
 contourpy==1.2.0
@@ -23,7 +25,7 @@ decorator==5.1.1
     # via ipython
 executing==2.0.1
     # via stack-data
-fonttools==4.49.0
+fonttools==4.69.1
     # via matplotlib
 iniconfig==2.0.0
     # via pytest
@@ -48,7 +50,7 @@ numpy==1.26.4
     # via jlrye
     # via matplotlib
     # via pandas
-packaging==23.2
+packaging==26.4
     # via black
     # via matplotlib
     # via pytest
@@ -56,15 +58,15 @@ pandas==2.2.1
     # via jlrye
 parso==0.8.3
     # via jedi
-pathspec==0.12.1
+pathspec==1.1.1
     # via black
 pexpect==4.9.0
     # via ipython
-pillow==10.2.0
+pillow==13.0.0
     # via matplotlib
 platformdirs==4.2.0
     # via black
-pluggy==1.4.0
+pluggy==1.7.0
     # via pytest
 prompt-toolkit==3.0.43
     # via ipython
@@ -76,14 +78,17 @@ pydantic==2.6.3
     # via jlrye
 pydantic-core==2.16.3
     # via pydantic
-pygments==2.17.2
+pygments==2.21.0
     # via ipython
+    # via pytest
 pyparsing==3.1.1
     # via matplotlib
-pytest==8.0.2
+pytest==9.2.0
 python-dateutil==2.9.0.post0
     # via matplotlib
     # via pandas
+pytokens==0.4.1
+    # via black
 pytz==2024.1
     # via pandas
 ruff==0.3.0
