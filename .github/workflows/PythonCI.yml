@@ -31,6 +31,6 @@ jobs:
       - name: Run rye config
         run: rye config --set-bool behavior.use-uv=true
       - name: Run rye sync
-        run: rye sync
+        run: rye sync --no-lock
       - name: Run rye run pytest
         run: rye run pytest
